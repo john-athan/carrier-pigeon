@@ -1,5 +1,6 @@
 {
   "zip": "carrier-pigeon-{version}.zip",
+  "storeId": "dblffmdgkefdgboeodpfdcnkcnimojcl",
   "hosts": ["*://*/*"],
   "allow": {
     "html": ["popup.js"]
