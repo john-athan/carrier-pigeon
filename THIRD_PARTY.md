@@ -21,7 +21,7 @@ from it.
 
 ## Reviewed and cleared
 
-Findings from `oss provenance utm-randomizer` that turn out to be convergent
+Findings from `oss provenance carrier-pigeon` that turn out to be convergent
 output rather than copying, with the date and the reasoning.
 
 **2026-09-09, two lines of ordinary JavaScript.** The gate flagged both against

@@ -40,5 +40,5 @@ jobs:
       # The store zip as it would be uploaded, for a look before a release.
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: utm-randomizer-package
+          name: carrier-pigeon-package
           path: "*.zip"

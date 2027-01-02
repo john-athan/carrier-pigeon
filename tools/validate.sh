@@ -1,6 +1,6 @@
 #!/bin/sh
 # Every check this extension has. Run it directly, through `oss check
-# utm-randomizer`, or from CI, which calls this file and nothing else.
+# carrier-pigeon`, or from CI, which calls this file and nothing else.
 #
 # The checks every extension in the fleet shares live in tools/webext.mjs,
 # which oss-kit owns; what is particular to this one is in webext.json and
